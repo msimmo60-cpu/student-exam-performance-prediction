@@ -83,11 +83,13 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook, and 
 
 ## Limitations
 
-The dataset may contain self-reporting bias and may not represent all university student populations. Predictive associations should not be interpreted as causal relationships. Additional external validation is necessary before applying these models in educational environments.
+The dataset may contain self reporting bias and may not represent all university student populations. Predictive associations should not be interpreted as causal relationships. Additional external validation is necessary before applying these models in educational environments.
 
 ## Acknowledgments
 
-OpenAI's ChatGPT was used to assist with project planning, code development, debugging, experimental design, explanations, visualization development, and report preparation. The author is responsible for reviewing the implementation and verifying the experimental results and conclusions.
+OpenAI's ChatGPT was used as a supplementary resource throughout this project to assist with project organization, code development, debugging, and refinement of written explanations. AI was used to support the learning and development process rather than serve as a replacement for the author's independent work.
+
+The author actively participated in the implementation, execution, and evaluation of the machine learning models. All AI assisted contributions were reviewed for accuracy, relevance, and understanding. The author takes full responsibility for the final implementation, experimental results, analysis, interpretations, and conclusions presented in this project.
 
 ## References
 
