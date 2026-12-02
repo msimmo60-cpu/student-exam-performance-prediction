@@ -53,6 +53,24 @@ The dataset contains 10,000 student records and 27 original columns. According t
 | Linear Regression | 3.7569 | 27.2221 | 5.2175 | 0.4450 |
 | Decision Tree Regression | 3.1933 | 25.8906 | 5.0883 | 0.4721 |
 
+## Results Visualizations
+
+### Final Model Comparison
+
+![Model Comparison](Figures/final_rmse_comparison.png)
+
+### Decision Tree Hyperparameter Tuning
+
+![Tree Depth Experiment](Figures/tree_depth_experiment.png)
+
+### Academic vs. Lifestyle Features
+
+![Feature Group Experiment](Figures/feature_group_experiment.png)
+
+### Feature Importance
+
+![Feature Importance](Figures/feature_importance.png)
+
 ## Key Findings
 
 - Decision Tree Regression achieved the strongest test performance.
